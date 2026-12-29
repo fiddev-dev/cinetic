@@ -1,0 +1,629 @@
+{
+  "file": "chessions-video-template.mp4",
+  "video_codec": "h264",
+  "fps": 60.0,
+  "frames": 2176,
+  "pixel_format": "yuv420p",
+  "colorspace": "bt709",
+  "seconds": 36.266666666666666,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "signal": {
+    "color_primaries": "bt709",
+    "color_transfer": "bt709",
+    "color_space": "bt709",
+    "color_range": "tv",
+    "sample_aspect_ratio": "1:1",
+    "field_order": "progressive"
+  },
+  "inspect": {
+    "irregular_timestamps": [],
+    "possible_doubled_frames": [],
+    "local_flashes_xy": {},
+    "low_motion_runs": [
+      [
+        1996,
+        2175
+      ],
+      [
+        1883,
+        1994
+      ],
+      [
+        181,
+        249
+      ],
+      [
+        18,
+        67
+      ],
+      [
+        251,
+        294
+      ],
+      [
+        1848,
+        1874
+      ],
+      [
+        100,
+        122
+      ],
+      [
+        1794,
+        1816
+      ]
+    ],
+    "near_solid_runs": [
+      [
+        1184,
+        1184
+      ]
+    ],
+    "isolated_spikes": [
+      672,
+      709,
+      715,
+      726,
+      811,
+      816,
+      817,
+      822,
+      828,
+      845,
+      1003,
+      1056,
+      1083,
+      1147,
+      1195,
+      1196,
+      1201,
+      1205,
+      1206,
+      1233,
+      1235,
+      1247,
+      1294,
+      1306,
+      1312,
+      1345,
+      1495,
+      1668
+    ],
+    "largest_changes": [
+      1294,
+      1056,
+      1203,
+      570,
+      1495,
+      487,
+      611,
+      1438
+    ]
+  },
+  "errors": [],
+  "headers": {
+    "container": {},
+    "first_avc": {
+      "video_full_range_flag": 0,
+      "colour_primaries": 1,
+      "transfer_characteristics": 1,
+      "matrix_coefficients": 1
+    },
+    "coverage": "Partial. Inspect any missing tags independently."
+  },
+  "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": "48000",
+    "duration": "36.266667",
+    "offset_ms": 0.0,
+    "integrated_lufs": -13.3,
+    "true_peak_dbtp": -1.4
+  },
+  "edit": {
+    "joins": [
+      {
+        "beat": 1,
+        "first": 96,
+        "contact": 112,
+        "last": 148,
+        "carry": "real card_01 aligning to gallery slot 1",
+        "motion": "",
+        "label": "Five real Chessions template cards fan out in parallax depth and align toward the gallery",
+        "peak_frame": 146,
+        "peak_delta": 0.8148,
+        "contact_delta": 0.0235
+      },
+      {
+        "beat": 2,
+        "first": 336,
+        "contact": 352,
+        "last": 388,
+        "carry": "clicked card_01 expanding into template-preview player",
+        "motion": "",
+        "label": "Real chessions.online/template desktop screenshot with smooth scroll and pointer click on card 1",
+        "peak_frame": 337,
+        "peak_delta": 1.8191,
+        "contact_delta": 0.2569
+      },
+      {
+        "beat": 3,
+        "first": 656,
+        "contact": 672,
+        "last": 708,
+        "carry": "live brilliant knight preview frame",
+        "motion": "",
+        "label": "Real chessions.online/template-preview screenshot with live e.t playback and macro spec highlights",
+        "peak_frame": 661,
+        "peak_delta": 10.8941,
+        "contact_delta": 4.4358
+      },
+      {
+        "beat": 4,
+        "first": 1044,
+        "contact": 1056,
+        "last": 1086,
+        "carry": "live 16:9 3D preview transitioning to preview_trail page",
+        "motion": "",
+        "label": "Style switch spectacle across 1:1 Reels templates and 16:9 cinematic 3D bishop template",
+        "peak_frame": 1056,
+        "peak_delta": 30.3127,
+        "contact_delta": 30.3127
+      },
+      {
+        "beat": 5,
+        "first": 1396,
+        "contact": 1408,
+        "last": 1440,
+        "carry": "finished studio video card folding into Bastion Rook mark",
+        "motion": "",
+        "label": "Macro push onto real Use Template button click, Main Move #6 mapping, and WebCodecs browser export",
+        "peak_frame": 1438,
+        "peak_delta": 11.3877,
+        "contact_delta": 0.1254
+      },
+      {
+        "beat": 6,
+        "first": 1780,
+        "contact": 1792,
+        "last": 1864,
+        "carry": "centered Bastion Rook tile and clean 1.6s still hold",
+        "motion": "fold",
+        "label": "Template frame folds into Chessions Bastion Rook mark, wordmark, and chessions.online/template",
+        "peak_frame": 1781,
+        "peak_delta": 2.9003,
+        "contact_delta": 1.1327
+      }
+    ],
+    "passages": [
+      {
+        "first": 0,
+        "stop": 112,
+        "lead": "type",
+        "count": 1,
+        "seconds": 1.8667
+      },
+      {
+        "first": 112,
+        "stop": 352,
+        "lead": "image",
+        "count": 1,
+        "seconds": 4.0
+      },
+      {
+        "first": 352,
+        "stop": 1056,
+        "lead": "ui",
+        "count": 2,
+        "seconds": 11.7333
+      },
+      {
+        "first": 1056,
+        "stop": 1408,
+        "lead": "image",
+        "count": 1,
+        "seconds": 5.8667
+      },
+      {
+        "first": 1408,
+        "stop": 1792,
+        "lead": "ui",
+        "count": 1,
+        "seconds": 6.4
+      },
+      {
+        "first": 1792,
+        "stop": 2176,
+        "lead": "mark",
+        "count": 1,
+        "seconds": 6.4
+      }
+    ],
+    "script": {
+      "lines": [
+        {
+          "frame": 0,
+          "first": 22,
+          "until": 108,
+          "line": "Great moves deserve great edits",
+          "words": 5,
+          "seconds": 1.4333,
+          "role": "hook"
+        },
+        {
+          "frame": 112,
+          "first": 168,
+          "until": 318,
+          "line": "Skip manual keyframing",
+          "words": 3,
+          "seconds": 2.5,
+          "role": "promise"
+        },
+        {
+          "frame": 1056,
+          "first": 1080,
+          "until": 1172,
+          "line": "Square reels to widescreen 3D",
+          "words": 5,
+          "seconds": 1.5333,
+          "role": "proof"
+        },
+        {
+          "frame": 1792,
+          "first": 1888,
+          "until": 2176,
+          "line": "Turn your best moves into standout videos",
+          "words": 7,
+          "seconds": 4.8,
+          "role": "payoff"
+        }
+      ],
+      "clear_intervals": [
+        [
+          22,
+          108
+        ],
+        [
+          168,
+          318
+        ],
+        [
+          1080,
+          1172
+        ],
+        [
+          1888,
+          2176
+        ]
+      ],
+      "clear_frames": 616,
+      "clear_seconds": 10.2667,
+      "gaps": [
+        [
+          0,
+          22
+        ],
+        [
+          108,
+          168
+        ],
+        [
+          318,
+          1080
+        ],
+        [
+          1172,
+          1888
+        ]
+      ],
+      "basis": "Author-marked editorial text. Overlapping clear frames count once."
+    },
+    "basis": "Editor labels. Inspect the decoded samples against the intended actions.",
+    "mode": "launch",
+    "beats": [
+      {
+        "frame": 0,
+        "kind": "copy",
+        "label": "Kinetic line opens a horizontal seam into real Chessions template cards",
+        "feature": "",
+        "line": "Great moves deserve great edits",
+        "role": "hook",
+        "carry": "real e.t brilliant knight template card",
+        "motion": "",
+        "stop": 112,
+        "sample": 55,
+        "seconds": 1.8667,
+        "readable": 22,
+        "read_until": 108,
+        "read_frames": 86,
+        "read_seconds": 1.4333,
+        "lead": "type"
+      },
+      {
+        "frame": 112,
+        "kind": "action",
+        "label": "Five real Chessions template cards fan out in parallax depth and align toward the gallery",
+        "feature": "",
+        "line": "Skip manual keyframing",
+        "role": "promise",
+        "carry": "real card_01 aligning to gallery slot 1",
+        "motion": "",
+        "stop": 352,
+        "sample": 231,
+        "seconds": 4.0,
+        "readable": 168,
+        "read_until": 318,
+        "read_frames": 150,
+        "read_seconds": 2.5,
+        "lead": "image"
+      },
+      {
+        "frame": 352,
+        "kind": "product",
+        "label": "Real chessions.online/template desktop screenshot with smooth scroll and pointer click on card 1",
+        "feature": "Video Templates Library",
+        "carry": "clicked card_01 expanding into template-preview player",
+        "motion": "",
+        "stop": 672,
+        "sample": 511,
+        "seconds": 5.3333,
+        "lead": "ui"
+      },
+      {
+        "frame": 672,
+        "kind": "product",
+        "label": "Real chessions.online/template-preview screenshot with live e.t playback and macro spec highlights",
+        "feature": "Live Template Preview",
+        "carry": "live brilliant knight preview frame",
+        "motion": "",
+        "stop": 1056,
+        "sample": 863,
+        "seconds": 6.4,
+        "lead": "ui"
+      },
+      {
+        "frame": 1056,
+        "kind": "effect",
+        "label": "Style switch spectacle across 1:1 Reels templates and 16:9 cinematic 3D bishop template",
+        "feature": "Multi-Format Presets",
+        "line": "Square reels to widescreen 3D",
+        "role": "proof",
+        "carry": "live 16:9 3D preview transitioning to preview_trail page",
+        "motion": "",
+        "stop": 1408,
+        "sample": 1231,
+        "seconds": 5.8667,
+        "readable": 1080,
+        "read_until": 1172,
+        "read_frames": 92,
+        "read_seconds": 1.5333,
+        "lead": "image"
+      },
+      {
+        "frame": 1408,
+        "kind": "action",
+        "label": "Macro push onto real Use Template button click, Main Move #6 mapping, and WebCodecs browser export",
+        "feature": "One-Click Apply & Export",
+        "carry": "finished studio video card folding into Bastion Rook mark",
+        "motion": "",
+        "stop": 1792,
+        "sample": 1599,
+        "seconds": 6.4,
+        "lead": "ui"
+      },
+      {
+        "frame": 1792,
+        "kind": "brand",
+        "label": "Template frame folds into Chessions Bastion Rook mark, wordmark, and chessions.online/template",
+        "feature": "",
+        "line": "Turn your best moves into standout videos",
+        "role": "payoff",
+        "carry": "centered Bastion Rook tile and clean 1.6s still hold",
+        "motion": "fold",
+        "stop": 2176,
+        "sample": 1983,
+        "seconds": 6.4,
+        "readable": 1888,
+        "read_until": 2176,
+        "read_frames": 288,
+        "read_seconds": 4.8,
+        "lead": "mark"
+      }
+    ],
+    "features": [
+      "Video Templates Library",
+      "Live Template Preview",
+      "One-Click Apply & Export"
+    ],
+    "frames_by_kind": {
+      "product": 704,
+      "action": 624,
+      "result": 0,
+      "context": 0,
+      "effect": 352,
+      "copy": 112,
+      "brand": 384
+    },
+    "product_frames": 1328,
+    "away_intervals": [
+      [
+        0,
+        112
+      ],
+      [
+        1056,
+        1408
+      ],
+      [
+        1792,
+        2176
+      ]
+    ],
+    "questions": []
+  },
+  "sheets": [
+    {
+      "file": "overview.png",
+      "cols": 6,
+      "frames_in_reading_order": [
+        0,
+        62,
+        124,
+        186,
+        249,
+        311,
+        373,
+        435,
+        497,
+        559,
+        621,
+        684,
+        746,
+        808,
+        870,
+        932,
+        994,
+        1056,
+        1119,
+        1181,
+        1243,
+        1305,
+        1367,
+        1429,
+        1491,
+        1554,
+        1616,
+        1678,
+        1740,
+        1802,
+        1864,
+        1926,
+        1989,
+        2051,
+        2113,
+        2175
+      ],
+      "center": null
+    },
+    {
+      "file": "edit-01.png",
+      "cols": 4,
+      "frames_in_reading_order": [
+        55,
+        231,
+        511,
+        863,
+        1231,
+        1599,
+        1983
+      ],
+      "center": null,
+      "title": "Edit \u00b7 01"
+    },
+    {
+      "file": "words-01.png",
+      "cols": 5,
+      "frames_in_reading_order": [
+        21,
+        22,
+        64,
+        107,
+        108,
+        167,
+        168,
+        242,
+        317,
+        318,
+        1079,
+        1080,
+        1125,
+        1171,
+        1172,
+        1887,
+        1888,
+        2031,
+        2175,
+        2175
+      ],
+      "center": null,
+      "reading_rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "title": "Words \u00b7 1\u20134"
+    },
+    {
+      "file": "join-01.png",
+      "cols": 7,
+      "frames_in_reading_order": [
+        96,
+        104,
+        111,
+        112,
+        113,
+        130,
+        148,
+        336,
+        344,
+        351,
+        352,
+        353,
+        370,
+        388,
+        656,
+        664,
+        671,
+        672,
+        673,
+        690,
+        708,
+        1044,
+        1050,
+        1055,
+        1056,
+        1057,
+        1071,
+        1086
+      ],
+      "center": null,
+      "join_rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "title": "Joins \u00b7 1\u20134"
+    },
+    {
+      "file": "join-02.png",
+      "cols": 7,
+      "frames_in_reading_order": [
+        1396,
+        1402,
+        1407,
+        1408,
+        1409,
+        1424,
+        1440,
+        1780,
+        1786,
+        1791,
+        1792,
+        1793,
+        1828,
+        1864
+      ],
+      "center": null,
+      "join_rows": [
+        4,
+        5
+      ],
+      "title": "Joins \u00b7 5\u20136"
+    }
+  ]
+}
