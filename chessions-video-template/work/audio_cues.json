@@ -1,0 +1,156 @@
+{
+  "tts": [
+    {
+      "slug": "01_hook",
+      "start_frame": 10,
+      "end_frame": 335,
+      "start_s": 0.167,
+      "end_s": 5.587
+    },
+    {
+      "slug": "02_gallery",
+      "start_frame": 360,
+      "end_frame": 636,
+      "start_s": 6.0,
+      "end_s": 10.599
+    },
+    {
+      "slug": "03_preview",
+      "start_frame": 684,
+      "end_frame": 1042,
+      "start_s": 11.4,
+      "end_s": 17.368
+    },
+    {
+      "slug": "04_styles",
+      "start_frame": 1066,
+      "end_frame": 1392,
+      "start_s": 17.767,
+      "end_s": 23.199
+    },
+    {
+      "slug": "05_workflow",
+      "start_frame": 1420,
+      "end_frame": 1728,
+      "start_s": 23.667,
+      "end_s": 28.806
+    },
+    {
+      "slug": "06_outro",
+      "start_frame": 1806,
+      "end_frame": 2076,
+      "start_s": 30.1,
+      "end_s": 34.598
+    }
+  ],
+  "sfx": [
+    {
+      "frame": 76,
+      "action": "wipe_snap",
+      "pan": 0.0,
+      "gain": 0.3
+    },
+    {
+      "frame": 118,
+      "action": "card_tick",
+      "pan": -0.35,
+      "gain": 0.34
+    },
+    {
+      "frame": 134,
+      "action": "card_tick",
+      "pan": 0.35,
+      "gain": 0.3
+    },
+    {
+      "frame": 150,
+      "action": "card_tick",
+      "pan": -0.18,
+      "gain": 0.28
+    },
+    {
+      "frame": 166,
+      "action": "card_tick",
+      "pan": 0.22,
+      "gain": 0.26
+    },
+    {
+      "frame": 352,
+      "action": "wipe_snap",
+      "pan": 0.0,
+      "gain": 0.34
+    },
+    {
+      "frame": 640,
+      "action": "ui_click",
+      "pan": -0.25,
+      "gain": 0.56
+    },
+    {
+      "frame": 672,
+      "action": "wipe_snap",
+      "pan": 0.0,
+      "gain": 0.3
+    },
+    {
+      "frame": 792,
+      "action": "spec_1",
+      "pan": 0.32,
+      "gain": 0.28
+    },
+    {
+      "frame": 840,
+      "action": "spec_2",
+      "pan": 0.32,
+      "gain": 0.28
+    },
+    {
+      "frame": 888,
+      "action": "spec_3",
+      "pan": 0.32,
+      "gain": 0.28
+    },
+    {
+      "frame": 952,
+      "action": "piece_tap",
+      "pan": -0.22,
+      "gain": 0.44
+    },
+    {
+      "frame": 1056,
+      "action": "wipe_snap",
+      "pan": 0.0,
+      "gain": 0.4
+    },
+    {
+      "frame": 1184,
+      "action": "wipe_snap",
+      "pan": 0.0,
+      "gain": 0.46
+    },
+    {
+      "frame": 1312,
+      "action": "wipe_snap",
+      "pan": 0.0,
+      "gain": 0.38
+    },
+    {
+      "frame": 1472,
+      "action": "ui_click",
+      "pan": 0.18,
+      "gain": 0.58
+    },
+    {
+      "frame": 1568,
+      "action": "piece_tap",
+      "pan": 0.22,
+      "gain": 0.42
+    },
+    {
+      "frame": 1728,
+      "action": "confirm",
+      "pan": 0.15,
+      "gain": 0.48
+    }
+  ]
+}

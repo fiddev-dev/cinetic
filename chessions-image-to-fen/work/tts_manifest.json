@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "01_hook",
+    "text": "See a brilliant position? Stop setting up pieces by hand.",
+    "duration": 3.902,
+    "file": "D:\\cinetic\\chessions-image-to-fen\\audio\\tts\\01_hook.wav"
+  },
+  {
+    "slug": "02_input",
+    "text": "Drop a screenshot, a book diagram, or a real board photo into Chessions.",
+    "duration": 4.9391,
+    "file": "D:\\cinetic\\chessions-image-to-fen\\audio\\tts\\02_input.wav"
+  },
+  {
+    "slug": "03_scan",
+    "text": "Lusquare locks all four corners, reads every square, and maps every piece.",
+    "duration": 5.8614,
+    "file": "D:\\cinetic\\chessions-image-to-fen\\audio\\tts\\03_scan.wav"
+  },
+  {
+    "slug": "04_fen",
+    "text": "In seconds, you get an exact FEN string and a playable digital board.",
+    "duration": 5.2428,
+    "file": "D:\\cinetic\\chessions-image-to-fen\\audio\\tts\\04_fen.wav"
+  },
+  {
+    "slug": "05_stockfish",
+    "text": "Jump straight into Stockfish analysis with one click.",
+    "duration": 3.4233,
+    "file": "D:\\cinetic\\chessions-image-to-fen\\audio\\tts\\05_stockfish.wav"
+  },
+  {
+    "slug": "06_outro",
+    "text": "Scan any board. Chessions.",
+    "duration": 2.7784,
+    "file": "D:\\cinetic\\chessions-image-to-fen\\audio\\tts\\06_outro.wav"
+  }
+]

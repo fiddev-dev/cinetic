@@ -1,0 +1,78 @@
+[
+  {
+    "frame": 0,
+    "kind": "copy",
+    "lead": "type",
+    "label": "Kinetic line opens a horizontal seam into real Chessions template cards",
+    "line": "Great moves deserve great edits",
+    "role": "hook",
+    "readable": 22,
+    "read_until": 108,
+    "carry": "real e.t brilliant knight template card"
+  },
+  {
+    "frame": 112,
+    "kind": "action",
+    "lead": "image",
+    "label": "Five real Chessions template cards fan out in parallax depth and align toward the gallery",
+    "line": "Skip manual keyframing",
+    "role": "promise",
+    "readable": 168,
+    "read_until": 318,
+    "carry": "real card_01 aligning to gallery slot 1",
+    "join": [96, 112, 148]
+  },
+  {
+    "frame": 352,
+    "kind": "product",
+    "lead": "ui",
+    "label": "Real chessions.online/template desktop screenshot with smooth scroll and pointer click on card 1",
+    "feature": "Video Templates Library",
+    "carry": "clicked card_01 expanding into template-preview player",
+    "join": [336, 352, 388]
+  },
+  {
+    "frame": 672,
+    "kind": "product",
+    "lead": "ui",
+    "label": "Real chessions.online/template-preview screenshot with live e.t playback and macro spec highlights",
+    "feature": "Live Template Preview",
+    "carry": "live brilliant knight preview frame",
+    "join": [656, 672, 708]
+  },
+  {
+    "frame": 1056,
+    "kind": "effect",
+    "lead": "image",
+    "label": "Style switch spectacle across 1:1 Reels templates and 16:9 cinematic 3D bishop template",
+    "line": "Square reels to widescreen 3D",
+    "role": "proof",
+    "feature": "Multi-Format Presets",
+    "readable": 1080,
+    "read_until": 1172,
+    "carry": "live 16:9 3D preview transitioning to preview_trail page",
+    "join": [1044, 1056, 1086]
+  },
+  {
+    "frame": 1408,
+    "kind": "action",
+    "lead": "ui",
+    "label": "Macro push onto real Use Template button click, Main Move #6 mapping, and WebCodecs browser export",
+    "feature": "One-Click Apply & Export",
+    "carry": "finished studio video card folding into Bastion Rook mark",
+    "join": [1396, 1408, 1440]
+  },
+  {
+    "frame": 1792,
+    "kind": "brand",
+    "lead": "mark",
+    "label": "Template frame folds into Chessions Bastion Rook mark, wordmark, and chessions.online/template",
+    "line": "Turn your best moves into standout videos",
+    "role": "payoff",
+    "carry": "centered Bastion Rook tile and clean 1.6s still hold",
+    "motion": "fold",
+    "readable": 1888,
+    "read_until": 2176,
+    "join": [1780, 1792, 1864]
+  }
+]

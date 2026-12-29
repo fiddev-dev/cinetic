@@ -1,0 +1,83 @@
+[
+  {
+    "frame": 0,
+    "kind": "copy",
+    "lead": "type",
+    "label": "Opening kinetic headline opens a seam around the 3D wooden board photo",
+    "line": "See a brilliant position?",
+    "role": "hook",
+    "readable": 18,
+    "read_until": 120,
+    "carry": "tilted 3D wooden chessboard photo"
+  },
+  {
+    "frame": 126,
+    "kind": "action",
+    "lead": "image",
+    "label": "Viewfinder locks and shutter captures the 3D physical chessboard",
+    "line": "No manual setup.",
+    "role": "promise",
+    "readable": 188,
+    "read_until": 252,
+    "carry": "captured 3D wooden board frame",
+    "join": [114, 126, 152]
+  },
+  {
+    "frame": 270,
+    "kind": "product",
+    "lead": "ui",
+    "label": "Chessions Image to FEN UI enters with passing 2D screenshot, book diagram, and 3D photo",
+    "feature": "Multi-format Auto Detect",
+    "carry": "3D wooden board photo inside dropzone",
+    "join": [252, 270, 296]
+  },
+  {
+    "frame": 567,
+    "kind": "action",
+    "lead": "ui",
+    "label": "Cursor presses Detect Position on Real Board mode (Lusquare 1.0)",
+    "feature": "Detect Position",
+    "carry": "3D board photo expanding into macro scanner",
+    "join": [558, 567, 585]
+  },
+  {
+    "frame": 585,
+    "kind": "effect",
+    "lead": "image",
+    "label": "4-corner perspective lock (a1->a8->h8->h1), 8x8 grid, neural scan, and perspective unwarp",
+    "feature": "Lusquare 1.0 Vision",
+    "carry": "unwarped digital chessboard",
+    "join": [864, 882, 954]
+  },
+  {
+    "frame": 960,
+    "kind": "result",
+    "lead": "ui",
+    "label": "Split Result view with rank-by-rank synchronized FEN decode and Copy FEN",
+    "feature": "Instant FEN Output",
+    "carry": "playable Digital FEN board",
+    "join": [948, 960, 990]
+  },
+  {
+    "frame": 1305,
+    "kind": "result",
+    "lead": "ui",
+    "label": "One-click Stockfish analysis opens with +3.4 eval bar and Bxf7+ best move arrow",
+    "feature": "Stockfish Analysis",
+    "carry": "8x8 board geometry folding into Rook mark",
+    "join": [1275, 1305, 1368]
+  },
+  {
+    "frame": 1545,
+    "kind": "brand",
+    "lead": "mark",
+    "label": "Chessions Bastion Rook mark, wordmark, and URL resolve into clean 1.5s hold",
+    "line": "Scan any board. Chessions.",
+    "role": "payoff",
+    "carry": "8x8 board geometry folding into the centered Bastion Rook tile",
+    "motion": "fold",
+    "readable": 1620,
+    "read_until": 1800,
+    "join": [1535, 1545, 1620]
+  }
+]

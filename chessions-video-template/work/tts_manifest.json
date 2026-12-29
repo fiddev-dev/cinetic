@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "01_hook",
+    "text": "Great chess moves deserve great edits. Skip hours of manual keyframing.",
+    "duration": 5.42,
+    "frames_60": 325,
+    "file": "D:\\cinetic\\chessions-video-template\\audio\\tts\\01_hook.wav"
+  },
+  {
+    "slug": "02_gallery",
+    "text": "Open Chessions Video Templates and pick a ready-made style built for creators.",
+    "duration": 4.5991,
+    "frames_60": 276,
+    "file": "D:\\cinetic\\chessions-video-template\\audio\\tts\\02_gallery.wav"
+  },
+  {
+    "slug": "03_preview",
+    "text": "Every template packs its own board, pieces, camera motion, and brilliant move effects.",
+    "duration": 5.9678,
+    "frames_60": 358,
+    "file": "D:\\cinetic\\chessions-video-template\\audio\\tts\\03_preview.wav"
+  },
+  {
+    "slug": "04_styles",
+    "text": "Switch between square reels and cinematic widescreen 3D in a single click.",
+    "duration": 5.4323,
+    "frames_60": 326,
+    "file": "D:\\cinetic\\chessions-video-template\\audio\\tts\\04_styles.wav"
+  },
+  {
+    "slug": "05_workflow",
+    "text": "Pick your main move, hit Use Template, and export straight from your browser.",
+    "duration": 5.1394,
+    "frames_60": 308,
+    "file": "D:\\cinetic\\chessions-video-template\\audio\\tts\\05_workflow.wav"
+  },
+  {
+    "slug": "06_outro",
+    "text": "Turn your best moves into standout videos. Chessions.",
+    "duration": 4.4985,
+    "frames_60": 270,
+    "file": "D:\\cinetic\\chessions-video-template\\audio\\tts\\06_outro.wav"
+  }
+]

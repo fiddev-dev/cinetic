@@ -1,0 +1,687 @@
+{
+  "file": "chessions-image-to-fen.mp4",
+  "video_codec": "h264",
+  "fps": 60.0,
+  "frames": 1800,
+  "pixel_format": "yuv420p",
+  "colorspace": "bt709",
+  "seconds": 30.0,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "signal": {
+    "color_primaries": "bt709",
+    "color_transfer": "bt709",
+    "color_space": "bt709",
+    "color_range": "tv",
+    "sample_aspect_ratio": "1:1",
+    "field_order": "progressive"
+  },
+  "inspect": {
+    "irregular_timestamps": [],
+    "possible_doubled_frames": [],
+    "local_flashes_xy": {},
+    "low_motion_runs": [
+      [
+        1607,
+        1799
+      ],
+      [
+        1366,
+        1514
+      ],
+      [
+        1154,
+        1269
+      ],
+      [
+        17,
+        80
+      ],
+      [
+        462,
+        519
+      ],
+      [
+        304,
+        355
+      ],
+      [
+        204,
+        247
+      ],
+      [
+        388,
+        430
+      ],
+      [
+        678,
+        715
+      ],
+      [
+        978,
+        1007
+      ],
+      [
+        1578,
+        1602
+      ],
+      [
+        521,
+        544
+      ],
+      [
+        1327,
+        1345
+      ],
+      [
+        1551,
+        1568
+      ],
+      [
+        551,
+        567
+      ],
+      [
+        164,
+        179
+      ]
+    ],
+    "near_solid_runs": [
+      [
+        269,
+        269
+      ],
+      [
+        1545,
+        1545
+      ]
+    ],
+    "isolated_spikes": [
+      181,
+      187,
+      270,
+      460
+    ],
+    "largest_changes": [
+      259,
+      1294,
+      1529,
+      435,
+      943,
+      576,
+      361,
+      144
+    ]
+  },
+  "errors": [],
+  "headers": {
+    "container": {},
+    "first_avc": {
+      "video_full_range_flag": 0,
+      "colour_primaries": 1,
+      "transfer_characteristics": 1,
+      "matrix_coefficients": 1
+    },
+    "coverage": "Partial. Inspect any missing tags independently."
+  },
+  "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "rate": "48000",
+    "duration": "30.000000",
+    "offset_ms": 0.0,
+    "integrated_lufs": -14.4,
+    "true_peak_dbtp": -2.2
+  },
+  "contacts": [
+    {
+      "frame": 9,
+      "action": "TTS 01_hook",
+      "largest_motion_offset": -4,
+      "peak_offset": 4,
+      "peak_dbfs": -10.4,
+      "at_dbfs": -40.6
+    },
+    {
+      "frame": 180,
+      "action": "Camera shutter snap",
+      "largest_motion_offset": 1,
+      "peak_offset": 0,
+      "peak_dbfs": -11.0,
+      "at_dbfs": -11.0
+    },
+    {
+      "frame": 279,
+      "action": "TTS 02_input",
+      "largest_motion_offset": 1,
+      "peak_offset": 3,
+      "peak_dbfs": -14.9,
+      "at_dbfs": -31.4
+    },
+    {
+      "frame": 300,
+      "action": "2D screenshot card",
+      "largest_motion_offset": -4,
+      "peak_offset": 2,
+      "peak_dbfs": -6.4,
+      "at_dbfs": -16.4
+    },
+    {
+      "frame": 372,
+      "action": "Book diagram card",
+      "largest_motion_offset": -4,
+      "peak_offset": -3,
+      "peak_dbfs": -2.4,
+      "at_dbfs": -13.2
+    },
+    {
+      "frame": 444,
+      "action": "Real 3D board lands",
+      "largest_motion_offset": -4,
+      "peak_offset": 4,
+      "peak_dbfs": -4.3,
+      "at_dbfs": -5.8
+    },
+    {
+      "frame": 567,
+      "action": "Detect Position click",
+      "largest_motion_offset": 4,
+      "peak_offset": 0,
+      "peak_dbfs": -7.1,
+      "at_dbfs": -7.1
+    },
+    {
+      "frame": 594,
+      "action": "TTS 03_scan",
+      "largest_motion_offset": 1,
+      "peak_offset": 4,
+      "peak_dbfs": -11.9,
+      "at_dbfs": -27.7
+    },
+    {
+      "frame": 612,
+      "action": "Corner a1 lock",
+      "largest_motion_offset": 0,
+      "peak_offset": 4,
+      "peak_dbfs": -4.0,
+      "at_dbfs": -10.6
+    },
+    {
+      "frame": 628,
+      "action": "Corner a8 lock",
+      "largest_motion_offset": -1,
+      "peak_offset": 4,
+      "peak_dbfs": -4.8,
+      "at_dbfs": -4.8
+    },
+    {
+      "frame": 644,
+      "action": "Corner h8 lock",
+      "largest_motion_offset": -1,
+      "peak_offset": -4,
+      "peak_dbfs": -8.0,
+      "at_dbfs": -11.7
+    },
+    {
+      "frame": 660,
+      "action": "Corner h1 lock",
+      "largest_motion_offset": -1,
+      "peak_offset": -4,
+      "peak_dbfs": -5.2,
+      "at_dbfs": -16.1
+    },
+    {
+      "frame": 726,
+      "action": "Lusquare 8x8 neural scan",
+      "largest_motion_offset": 1,
+      "peak_offset": -4,
+      "peak_dbfs": -3.7,
+      "at_dbfs": -12.9
+    },
+    {
+      "frame": 882,
+      "action": "Perspective unwarp settle",
+      "largest_motion_offset": 4,
+      "peak_offset": 3,
+      "peak_dbfs": -5.9,
+      "at_dbfs": -9.1
+    },
+    {
+      "frame": 969,
+      "action": "TTS 04_fen",
+      "largest_motion_offset": -4,
+      "peak_offset": 3,
+      "peak_dbfs": -2.6,
+      "at_dbfs": -27.0
+    },
+    {
+      "frame": 1008,
+      "action": "FEN rank 8",
+      "largest_motion_offset": 0,
+      "peak_offset": -3,
+      "peak_dbfs": -7.5,
+      "at_dbfs": -16.7
+    },
+    {
+      "frame": 1026,
+      "action": "FEN rank 7",
+      "largest_motion_offset": 1,
+      "peak_offset": -2,
+      "peak_dbfs": -16.5,
+      "at_dbfs": -18.4
+    },
+    {
+      "frame": 1044,
+      "action": "FEN rank 6",
+      "largest_motion_offset": 0,
+      "peak_offset": 2,
+      "peak_dbfs": -2.5,
+      "at_dbfs": -4.1
+    },
+    {
+      "frame": 1062,
+      "action": "FEN rank 5",
+      "largest_motion_offset": 1,
+      "peak_offset": -4,
+      "peak_dbfs": -3.4,
+      "at_dbfs": -6.8
+    },
+    {
+      "frame": 1080,
+      "action": "FEN rank 4",
+      "largest_motion_offset": 0,
+      "peak_offset": 1,
+      "peak_dbfs": -2.7,
+      "at_dbfs": -3.5
+    },
+    {
+      "frame": 1098,
+      "action": "FEN rank 3",
+      "largest_motion_offset": 0,
+      "peak_offset": 4,
+      "peak_dbfs": -2.9,
+      "at_dbfs": -19.8
+    },
+    {
+      "frame": 1116,
+      "action": "FEN rank 2",
+      "largest_motion_offset": 1,
+      "peak_offset": -2,
+      "peak_dbfs": -9.5,
+      "at_dbfs": -12.0
+    },
+    {
+      "frame": 1134,
+      "action": "FEN rank 1",
+      "largest_motion_offset": 0,
+      "peak_offset": 3,
+      "peak_dbfs": -8.2,
+      "at_dbfs": -9.6
+    },
+    {
+      "frame": 1179,
+      "action": "Copy FEN click",
+      "largest_motion_offset": 1,
+      "peak_offset": 1,
+      "peak_dbfs": -5.8,
+      "at_dbfs": -6.2
+    },
+    {
+      "frame": 1275,
+      "action": "Analysis button click",
+      "largest_motion_offset": -1,
+      "peak_offset": 0,
+      "peak_dbfs": -13.3,
+      "at_dbfs": -13.3
+    },
+    {
+      "frame": 1314,
+      "action": "TTS 05_stockfish",
+      "largest_motion_offset": 1,
+      "peak_offset": 3,
+      "peak_dbfs": -13.0,
+      "at_dbfs": -28.8
+    },
+    {
+      "frame": 1368,
+      "action": "Stockfish best move arrow",
+      "largest_motion_offset": -3,
+      "peak_offset": -1,
+      "peak_dbfs": -8.3,
+      "at_dbfs": -10.0
+    },
+    {
+      "frame": 1560,
+      "action": "TTS 06_outro",
+      "largest_motion_offset": 1,
+      "peak_offset": 4,
+      "peak_dbfs": -6.1,
+      "at_dbfs": -23.0
+    }
+  ],
+  "edit": {
+    "basis": "Editor labels. Inspect the decoded samples against the intended actions.",
+    "mode": "overview",
+    "beats": [
+      {
+        "frame": 0,
+        "kind": "copy",
+        "label": "Opening kinetic headline opens a seam around the 3D wooden board photo",
+        "feature": "",
+        "stop": 126,
+        "sample": 62,
+        "seconds": 2.1
+      },
+      {
+        "frame": 126,
+        "kind": "action",
+        "label": "Viewfinder locks and shutter captures the 3D physical chessboard",
+        "feature": "",
+        "stop": 270,
+        "sample": 197,
+        "seconds": 2.4
+      },
+      {
+        "frame": 270,
+        "kind": "product",
+        "label": "Chessions Image to FEN UI enters with passing 2D screenshot, book diagram, and 3D photo",
+        "feature": "Multi-format Auto Detect",
+        "stop": 567,
+        "sample": 418,
+        "seconds": 4.95
+      },
+      {
+        "frame": 567,
+        "kind": "action",
+        "label": "Cursor presses Detect Position on Real Board mode (Lusquare 1.0)",
+        "feature": "Detect Position",
+        "stop": 585,
+        "sample": 575,
+        "seconds": 0.3
+      },
+      {
+        "frame": 585,
+        "kind": "effect",
+        "label": "4-corner perspective lock (a1->a8->h8->h1), 8x8 grid, neural scan, and perspective unwarp",
+        "feature": "Lusquare 1.0 Vision",
+        "stop": 960,
+        "sample": 772,
+        "seconds": 6.25
+      },
+      {
+        "frame": 960,
+        "kind": "result",
+        "label": "Split Result view with rank-by-rank synchronized FEN decode and Copy FEN",
+        "feature": "Instant FEN Output",
+        "stop": 1305,
+        "sample": 1132,
+        "seconds": 5.75
+      },
+      {
+        "frame": 1305,
+        "kind": "result",
+        "label": "One-click Stockfish analysis opens with +3.4 eval bar and Bxf7+ best move arrow",
+        "feature": "Stockfish Analysis",
+        "stop": 1545,
+        "sample": 1424,
+        "seconds": 4.0
+      },
+      {
+        "frame": 1545,
+        "kind": "brand",
+        "label": "Chessions Bastion Rook mark, wordmark, and URL resolve into clean 1.5s hold",
+        "feature": "",
+        "stop": 1800,
+        "sample": 1672,
+        "seconds": 4.25
+      }
+    ],
+    "features": [
+      "Multi-format Auto Detect",
+      "Detect Position",
+      "Instant FEN Output",
+      "Stockfish Analysis"
+    ],
+    "frames_by_kind": {
+      "product": 297,
+      "action": 162,
+      "result": 585,
+      "context": 0,
+      "effect": 375,
+      "copy": 126,
+      "brand": 255
+    },
+    "product_frames": 1044,
+    "away_intervals": [
+      [
+        0,
+        126
+      ],
+      [
+        585,
+        960
+      ],
+      [
+        1545,
+        1800
+      ]
+    ],
+    "questions": [
+      [
+        0,
+        "Could the viewer see this change happen in the product?"
+      ],
+      [
+        0,
+        "What connects this stretch to the product?"
+      ],
+      [
+        585,
+        "Does this effect need a full second away from the task?"
+      ],
+      [
+        585,
+        "What connects this stretch to the product?"
+      ],
+      [
+        1545,
+        "What connects this stretch to the product?"
+      ]
+    ]
+  },
+  "sheets": [
+    {
+      "file": "overview.png",
+      "cols": 6,
+      "frames_in_reading_order": [
+        0,
+        51,
+        103,
+        154,
+        206,
+        257,
+        308,
+        360,
+        411,
+        463,
+        514,
+        565,
+        617,
+        668,
+        720,
+        771,
+        822,
+        874,
+        925,
+        977,
+        1028,
+        1079,
+        1131,
+        1182,
+        1234,
+        1285,
+        1336,
+        1388,
+        1439,
+        1491,
+        1542,
+        1593,
+        1645,
+        1696,
+        1748,
+        1799
+      ],
+      "center": null
+    },
+    {
+      "file": "edit-01.png",
+      "cols": 4,
+      "frames_in_reading_order": [
+        62,
+        197,
+        418,
+        575,
+        772,
+        1132,
+        1424,
+        1672
+      ],
+      "center": null,
+      "title": "Edit \u00b7 01"
+    },
+    {
+      "file": "strip-00181.png",
+      "cols": 5,
+      "frames_in_reading_order": [
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188
+      ],
+      "center": 181
+    },
+    {
+      "file": "strip-00259.png",
+      "cols": 5,
+      "frames_in_reading_order": [
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266
+      ],
+      "center": 259
+    },
+    {
+      "file": "strip-00270.png",
+      "cols": 5,
+      "frames_in_reading_order": [
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277
+      ],
+      "center": 270
+    },
+    {
+      "file": "strip-00460.png",
+      "cols": 5,
+      "frames_in_reading_order": [
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467
+      ],
+      "center": 460
+    },
+    {
+      "file": "strip-01294.png",
+      "cols": 5,
+      "frames_in_reading_order": [
+        1287,
+        1288,
+        1289,
+        1290,
+        1291,
+        1292,
+        1293,
+        1294,
+        1295,
+        1296,
+        1297,
+        1298,
+        1299,
+        1300,
+        1301
+      ],
+      "center": 1294
+    },
+    {
+      "file": "strip-01529.png",
+      "cols": 5,
+      "frames_in_reading_order": [
+        1522,
+        1523,
+        1524,
+        1525,
+        1526,
+        1527,
+        1528,
+        1529,
+        1530,
+        1531,
+        1532,
+        1533,
+        1534,
+        1535,
+        1536
+      ],
+      "center": 1529
+    }
+  ]
+}

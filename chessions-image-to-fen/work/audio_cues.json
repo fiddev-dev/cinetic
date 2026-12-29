@@ -1,0 +1,114 @@
+[
+  {
+    "frame": 9,
+    "action": "TTS 01_hook"
+  },
+  {
+    "frame": 180,
+    "action": "Camera shutter snap"
+  },
+  {
+    "frame": 279,
+    "action": "TTS 02_input"
+  },
+  {
+    "frame": 300,
+    "action": "2D screenshot card"
+  },
+  {
+    "frame": 372,
+    "action": "Book diagram card"
+  },
+  {
+    "frame": 444,
+    "action": "Real 3D board lands"
+  },
+  {
+    "frame": 567,
+    "action": "Detect Position click"
+  },
+  {
+    "frame": 594,
+    "action": "TTS 03_scan"
+  },
+  {
+    "frame": 612,
+    "action": "Corner a1 lock"
+  },
+  {
+    "frame": 628,
+    "action": "Corner a8 lock"
+  },
+  {
+    "frame": 644,
+    "action": "Corner h8 lock"
+  },
+  {
+    "frame": 660,
+    "action": "Corner h1 lock"
+  },
+  {
+    "frame": 726,
+    "action": "Lusquare 8x8 neural scan"
+  },
+  {
+    "frame": 882,
+    "action": "Perspective unwarp settle"
+  },
+  {
+    "frame": 969,
+    "action": "TTS 04_fen"
+  },
+  {
+    "frame": 1008,
+    "action": "FEN rank 8"
+  },
+  {
+    "frame": 1026,
+    "action": "FEN rank 7"
+  },
+  {
+    "frame": 1044,
+    "action": "FEN rank 6"
+  },
+  {
+    "frame": 1062,
+    "action": "FEN rank 5"
+  },
+  {
+    "frame": 1080,
+    "action": "FEN rank 4"
+  },
+  {
+    "frame": 1098,
+    "action": "FEN rank 3"
+  },
+  {
+    "frame": 1116,
+    "action": "FEN rank 2"
+  },
+  {
+    "frame": 1134,
+    "action": "FEN rank 1"
+  },
+  {
+    "frame": 1179,
+    "action": "Copy FEN click"
+  },
+  {
+    "frame": 1275,
+    "action": "Analysis button click"
+  },
+  {
+    "frame": 1314,
+    "action": "TTS 05_stockfish"
+  },
+  {
+    "frame": 1368,
+    "action": "Stockfish best move arrow"
+  },
+  {
+    "frame": 1560,
+    "action": "TTS 06_outro"
+  }
+]

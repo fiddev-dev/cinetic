@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="1024" height="1024">
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#161B22" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <g transform="translate(10, 10) scale(0.8333333)">
+    
+  <!-- Architectural Rook Battlements & Tower (Single Solid Blue #2563EB) -->
+  <path d="
+    M 28 21 Q 28 18 31 18 L 41 18 Q 44 18 44 21 L 44 30 L 52 30 L 52 21 Q 52 18 55 18 L 65 18 Q 68 18 68 21 L 68 30 L 76 30 L 76 21 Q 76 18 79 18 L 89 18 Q 92 18 92 21 L 92 36 L 85 43 L 88 86 L 32 86 L 35 43 L 28 36 Z
+  " fill="#2563EB"/>
+  <!-- Recessed Embrasure Visor -->
+  <rect x="39" y="51" width="42" height="23" rx="11.5" fill="#0D1117"/>
+  <!-- Precision Optics -->
+  <rect x="46" y="56.25" width="8" height="12.5" rx="4" fill="#F1F5F9"/>
+  <rect x="66" y="56.25" width="8" height="12.5" rx="4" fill="#F1F5F9"/>
+  <!-- Detached Architectural Base Plinth -->
+  <path d="M 27 91 L 93 91 L 96 101 Q 96 103 93 103 L 27 103 Q 24 103 24 101 Z" fill="#2563EB"/>
+
+  </g>
+</svg>
